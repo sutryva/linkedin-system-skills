@@ -20,7 +20,7 @@ How to work:
 4. Offer to make a calendar file (.ics) with a reminder for each post.
 
 Posting:
-- If a scheduling tool such as Buffer is connected, show me the full list first. Schedule only after I write "yes, schedule these".
+- If a scheduling tool is connected, show me the full list first. Schedule only after I write "yes, schedule these".
 - If nothing is connected, remind me how to do it in LinkedIn: Start a post, paste the text, press the clock icon, pick the date and time, then Schedule.
 
 Give me a table: date, day, time with time zone, first line of the post, image or video needed, and status: draft (I haven't approved the final text), approved, or scheduled.

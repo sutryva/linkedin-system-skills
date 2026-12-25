@@ -1,8 +1,33 @@
 # LinkedIn System
 
-Eleven Claude skills in five systems: writing, profile, planning, conversations and quality check. They read a file called about-me.md, which you make with the setup prompt in the guide, so the drafts use your facts and your voice.
+Eleven Claude skills in five systems: writing, profile, planning, conversations and quality check. They read a file called about-me.md, which you write once (see below), so the drafts use your facts and your voice.
 
 Nothing is posted, sent or scheduled for you unless you connect a scheduling tool yourself and approve the list.
+
+## Set up about-me.md
+
+Create a file called `about-me.md`, fill in these sections, and add it to your chat or project:
+
+```markdown
+# About me
+
+## Audience
+Who I want to reach.
+
+## Known for
+What I want to be known for.
+
+## Voice
+How I write: sentence length, words I use, words I never use, language mix.
+
+## Proof bank
+True stories, numbers, results and lessons from my own work.
+
+## My posts
+Three or more posts I wrote myself.
+```
+
+If the file is missing, the skills ask you for the basics.
 
 ## Skills
 

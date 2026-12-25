@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-system-skills",
+  "owner": {
+    "name": "sutryva"
+  },
+  "description": "LinkedIn writing, planning and engagement skills for Claude.",
+  "plugins": [
+    {
+      "name": "linkedin-system",
+      "source": "./",
+      "description": "11 skills that write, plan and check your LinkedIn content in your own voice. Drafts only: you approve and post everything yourself."
+    }
+  ]
+}
