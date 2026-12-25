@@ -1,0 +1,9 @@
+{
+  "name": "linkedin-system",
+  "displayName": "LinkedIn System",
+  "version": "1.0.0",
+  "description": "11 skills that write, plan and check your LinkedIn content in your own voice. Drafts only: you approve and post everything yourself.",
+  "author": {
+    "name": "Gaurav Ghai"
+  }
+}
